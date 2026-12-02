@@ -14,7 +14,7 @@ Aplicación web que permite buscar libros utilizando la API pública de **Open L
 
 - HTML5
 - CSS3
-- JavaScript
+- TypeScript
 - Web Components
 - [Open Library API](https://openlibrary.org/developers/api)
 
@@ -38,7 +38,21 @@ Aplicación web que permite buscar libros utilizando la API pública de **Open L
    npm install
    ```
 
-4. Ejecutar el proyecto según la configuración de desarrollo disponible o abrir `index.html` mediante un servidor local.
+4. Compilar el código TypeScript:
+
+   ```bash
+   npm run build
+   ```
+
+5. Abrir `index.html` mediante un servidor local para utilizar la aplicación.
+
+### Modo de desarrollo
+
+Para recompilar automáticamente los archivos TypeScript cada vez que se realicen modificaciones:
+
+```bash
+npm run dev
+```
 
 ## 🎯 Objetivo del proyecto
 
